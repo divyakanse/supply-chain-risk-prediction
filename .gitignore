@@ -1,0 +1,6 @@
+
+.venv/
+Dataset/
+DataCoSupplyChainDataset.csv
+__pycache__/
+*.pyc
