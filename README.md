@@ -1,3 +1,4 @@
+
 # Supply Chain Risk & Shipment Delay Prediction
 
 ## 1. Dataset
@@ -29,3 +30,7 @@ streamlit run app.py
 - The model intentionally excludes actual delivery outcomes and post-delivery fields to reduce target leakage.
 - Risk bands (under 30%, 30–70%, 70%+) are illustrative thresholds for this academic demo. They should be validated before real operational use.
 - Model scores are not guaranteed; report the metrics printed by your own run.
+
+# supply-chain-risk-prediction
+Machine Learning project for supply chain risk and shipment delay prediction using Python and Streamlit.
+
